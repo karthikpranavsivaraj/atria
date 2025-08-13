@@ -1,0 +1,5 @@
+pyserial
+msgpack
+pyarrow
+paho-mqtt
+requests
